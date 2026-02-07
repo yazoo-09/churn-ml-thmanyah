@@ -1,0 +1,12 @@
+pdf-engine: xelatex
+variables:
+  mainfont: "IBM Plex Sans Arabic"
+  mainfontoptions:
+    - Path=assets/fonts/IBM-Plex-Sans-Arabic/
+    - Extension=.otf
+    - UprightFont=IBMPlexSansArabic-Regular
+    - BoldFont=IBMPlexSansArabic-Bold
+    - ItalicFont=IBMPlexSansArabic-Regular
+  geometry:
+    - margin=1in
+  lang: ar
