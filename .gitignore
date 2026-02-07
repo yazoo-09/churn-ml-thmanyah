@@ -1,7 +1,17 @@
+# Data / artifacts
 data/
 mlruns/
+catboost_info/
+
+# Environments / caches
 .venv/
 __pycache__/
 *.pyc
-catboost_info/
+.ruff_cache/
+
+# OS / editor
+.DS_Store
+.vscode/
+
+# Large font zip (we keep extracted OTFs)
 assets/fonts/IBM-Plex-Sans-Arabic.zip

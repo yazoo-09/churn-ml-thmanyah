@@ -1,18 +1,14 @@
 import os
 from typing import Optional
 
-import mlflow
+import joblib
 import pandas as pd
 from fastapi import FastAPI
 from pydantic import BaseModel, Field
 
-DEFAULT_RUN_ID = "fad3133aa1e34fbe83970dacf5d30a2e"
-MODEL_URI = os.getenv("MODEL_URI", f"runs:/{DEFAULT_RUN_ID}/model")
-
+# Default: load from local file for Docker-friendly setup
+MODEL_PATH = os.getenv("MODEL_PATH", "models/baseline_logreg.joblib")
 THRESHOLD = float(os.getenv("CHURN_THRESHOLD", "0.50"))
-
-MLRUNS_DIR = os.getenv("MLFLOW_TRACKING_URI", f"file:{os.path.abspath('mlruns')}")
-mlflow.set_tracking_uri(MLRUNS_DIR)
 
 app = FastAPI(
     title="Churn Prediction API",
@@ -37,9 +33,7 @@ class PredictRequest(BaseModel):
     n_unique_songs_30d: float
 
     total_listen_secs_30d: float
-    avg_song_len_30d: Optional[float] = Field(
-        default=None, description="May be null if no NextSong in window."
-    )
+    avg_song_len_30d: Optional[float] = Field(default=None)
 
     was_paid_in_window: float
 
@@ -52,31 +46,24 @@ class PredictRequest(BaseModel):
 
 
 @app.on_event("startup")
-def load_model():
+def load_model() -> None:
     global model
-    model = mlflow.sklearn.load_model(MODEL_URI)
+    model = joblib.load(MODEL_PATH)
 
 
 @app.get("/health")
 def health():
-    return {
-        "status": "ok",
-        "model_uri": MODEL_URI,
-        "threshold": THRESHOLD,
-        "tracking_uri": MLRUNS_DIR,
-    }
+    return {"status": "ok", "model_path": MODEL_PATH, "threshold": THRESHOLD}
 
 
 @app.post("/predict")
 def predict(req: PredictRequest):
     df = pd.DataFrame([req.model_dump()])
-
     proba = float(model.predict_proba(df)[:, 1][0])
     decision = int(proba >= THRESHOLD)
-
     return {
         "p_churn": proba,
         "decision": decision,
         "threshold": THRESHOLD,
-        "model_uri": MODEL_URI,
+        "model_path": MODEL_PATH,
     }
