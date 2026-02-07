@@ -9,6 +9,8 @@ help:
 	@echo "  threshold   - Run threshold sweep (OOF)"
 	@echo "  api         - Run FastAPI locally"
 	@echo "  mlflow-ui   - Run MLflow UI locally"
+	@echo "  retrain      - Rebuild data, train, export model"
+
 
 format:
 	ruff format .
@@ -23,8 +25,8 @@ data:
 train:
 	python -m src.churn.models.train_baseline data/processed/dataset_full_v2.parquet
 
-threshold:
-	python -m src.churn.models.tune_threshold
+retrain:
+	python -m src.churn.pipelines.retrain
 
 api:
 	uvicorn src.churn.api.app:app --host 0.0.0.0 --port 8000 --reload
