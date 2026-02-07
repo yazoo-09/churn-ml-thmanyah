@@ -1,0 +1,12 @@
+{
+  "dataset": "data/processed/dataset_full_v2.parquet",
+  "n_rows": 383,
+  "label_rate": 0.17493472584856398,
+  "model_path": "models/baseline_logreg.joblib",
+  "metrics": {
+    "pr_auc": 0.33552283026752916,
+    "roc_auc": 0.7132533534857359,
+    "recall_at_10pct": 0.208955223880597,
+    "recall_at_20pct": 0.373134328358209
+  }
+}

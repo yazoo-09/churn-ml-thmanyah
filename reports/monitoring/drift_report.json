@@ -1,0 +1,123 @@
+{
+  "baseline_dataset": "data/processed/dataset_full_v2.parquet",
+  "current_dataset": "data/processed/dataset_full_v2.parquet",
+  "baseline_rows": 383,
+  "current_rows": 383,
+  "baseline_label_rate": 0.17493472584856398,
+  "current_label_rate": 0.17493472584856398,
+  "psi_thresholds": {
+    "moderate": 0.1,
+    "significant": 0.25
+  },
+  "drifted_features": [],
+  "feature_psi": {
+    "n_events_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_sessions_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_active_days_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_nextsong_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_thumbsup_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_thumbsdown_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_ads_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_addfriend_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_addplaylist_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_unique_artists_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_unique_songs_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "total_listen_secs_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "avg_song_len_30d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 380,
+      "current_n": 380
+    },
+    "n_downgrade_intent_7d": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "n_cancel_7d": {
+      "psi": NaN,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "thumbs_up_rate": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "thumbs_down_rate": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    },
+    "ads_rate": {
+      "psi": 0.0,
+      "bins": 10,
+      "baseline_n": 383,
+      "current_n": 383
+    }
+  }
+}

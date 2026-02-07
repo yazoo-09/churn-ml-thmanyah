@@ -1,0 +1,25 @@
+{
+  "dataset": "data/processed/dataset_full_v2.parquet",
+  "n_rows": 383,
+  "label_rate": 0.17493472584856398,
+  "feature_cols": [
+    "n_events_30d",
+    "n_sessions_30d",
+    "n_active_days_30d",
+    "n_nextsong_30d",
+    "n_thumbsup_30d",
+    "n_thumbsdown_30d",
+    "n_ads_30d",
+    "n_addfriend_30d",
+    "n_addplaylist_30d",
+    "n_unique_artists_30d",
+    "n_unique_songs_30d",
+    "total_listen_secs_30d",
+    "avg_song_len_30d",
+    "n_downgrade_intent_7d",
+    "n_cancel_7d",
+    "thumbs_up_rate",
+    "thumbs_down_rate",
+    "ads_rate"
+  ]
+}
