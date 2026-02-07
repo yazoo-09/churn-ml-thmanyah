@@ -1,0 +1,7 @@
+data/
+mlruns/
+.venv/
+__pycache__/
+*.pyc
+catboost_info/
+assets/fonts/IBM-Plex-Sans-Arabic.zip

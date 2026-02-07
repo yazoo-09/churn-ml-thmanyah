@@ -1,0 +1,9 @@
+duckdb
+pandas
+pyarrow
+scikit-learn
+mlflow
+fastapi
+uvicorn[standard]
+pydantic
+catboost

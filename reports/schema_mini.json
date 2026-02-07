@@ -1,0 +1,186 @@
+{
+  "file": "data/raw/customer_churn_mini.json",
+  "n_rows": 286500,
+  "n_cols": 18,
+  "schema": [
+    {
+      "col": "ts",
+      "type": "BIGINT"
+    },
+    {
+      "col": "userId",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "sessionId",
+      "type": "BIGINT"
+    },
+    {
+      "col": "page",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "auth",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "method",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "status",
+      "type": "BIGINT"
+    },
+    {
+      "col": "level",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "itemInSession",
+      "type": "BIGINT"
+    },
+    {
+      "col": "location",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "userAgent",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "lastName",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "firstName",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "registration",
+      "type": "BIGINT"
+    },
+    {
+      "col": "gender",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "artist",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "song",
+      "type": "VARCHAR"
+    },
+    {
+      "col": "length",
+      "type": "DOUBLE"
+    }
+  ],
+  "guesses": {
+    "user_col": "userId",
+    "time_col": "ts",
+    "event_col": "page"
+  },
+  "sample_5_rows": [
+    {
+      "ts": 1538352117000,
+      "userId": "30",
+      "sessionId": 29,
+      "page": "NextSong",
+      "auth": "Logged In",
+      "method": "PUT",
+      "status": 200,
+      "level": "paid",
+      "itemInSession": 50,
+      "location": "Bakersfield, CA",
+      "userAgent": "Mozilla/5.0 (Windows NT 6.1; WOW64; rv:31.0) Gecko/20100101 Firefox/31.0",
+      "lastName": "Freeman",
+      "firstName": "Colin",
+      "registration": 1538173362000,
+      "gender": "M",
+      "artist": "Martha Tilston",
+      "song": "Rockpools",
+      "length": 277.89016
+    },
+    {
+      "ts": 1538352180000,
+      "userId": "9",
+      "sessionId": 8,
+      "page": "NextSong",
+      "auth": "Logged In",
+      "method": "PUT",
+      "status": 200,
+      "level": "free",
+      "itemInSession": 79,
+      "location": "Boston-Cambridge-Newton, MA-NH",
+      "userAgent": "\"Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/37.0.2062.103 Safari/537.36\"",
+      "lastName": "Long",
+      "firstName": "Micah",
+      "registration": 1538331630000,
+      "gender": "M",
+      "artist": "Five Iron Frenzy",
+      "song": "Canada",
+      "length": 236.09424
+    },
+    {
+      "ts": 1538352394000,
+      "userId": "30",
+      "sessionId": 29,
+      "page": "NextSong",
+      "auth": "Logged In",
+      "method": "PUT",
+      "status": 200,
+      "level": "paid",
+      "itemInSession": 51,
+      "location": "Bakersfield, CA",
+      "userAgent": "Mozilla/5.0 (Windows NT 6.1; WOW64; rv:31.0) Gecko/20100101 Firefox/31.0",
+      "lastName": "Freeman",
+      "firstName": "Colin",
+      "registration": 1538173362000,
+      "gender": "M",
+      "artist": "Adam Lambert",
+      "song": "Time For Miracles",
+      "length": 282.8273
+    },
+    {
+      "ts": 1538352416000,
+      "userId": "9",
+      "sessionId": 8,
+      "page": "NextSong",
+      "auth": "Logged In",
+      "method": "PUT",
+      "status": 200,
+      "level": "free",
+      "itemInSession": 80,
+      "location": "Boston-Cambridge-Newton, MA-NH",
+      "userAgent": "\"Mozilla/5.0 (Windows NT 6.1; WOW64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/37.0.2062.103 Safari/537.36\"",
+      "lastName": "Long",
+      "firstName": "Micah",
+      "registration": 1538331630000,
+      "gender": "M",
+      "artist": "Enigma",
+      "song": "Knocking On Forbidden Doors",
+      "length": 262.71302
+    },
+    {
+      "ts": 1538352676000,
+      "userId": "30",
+      "sessionId": 29,
+      "page": "NextSong",
+      "auth": "Logged In",
+      "method": "PUT",
+      "status": 200,
+      "level": "paid",
+      "itemInSession": 52,
+      "location": "Bakersfield, CA",
+      "userAgent": "Mozilla/5.0 (Windows NT 6.1; WOW64; rv:31.0) Gecko/20100101 Firefox/31.0",
+      "lastName": "Freeman",
+      "firstName": "Colin",
+      "registration": 1538173362000,
+      "gender": "M",
+      "artist": "Daft Punk",
+      "song": "Harder Better Faster Stronger",
+      "length": 223.60771
+    }
+  ]
+}
